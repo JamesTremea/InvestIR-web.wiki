@@ -193,7 +193,7 @@ Termo utilizado de forma genérica para designar todas os títulos cuja remunera
 Expressão que denomina opções do mesmo tipo (compra ou venda) sobre um mesmo ativo, com o mesmo vencimento, e o mesmo preço de exercício. [(dicionario-de-finanças)](https://www.rico.com.vc/aprenda/dicionario-de-financas#S)     
 
 ### STRIKE
-O mesmo que ([Preço de Exercício de Opção](#pr_ex)).
+O mesmo que [Preço de Exercício de Opção](#pr_ex).
 
 ### TAXA DE ADMINISTRAÇÃO
 Taxa cobrada pela instituição financeira pela administração de um fundo de investimento. Como se trata da remuneração do serviço prestado pela instituição, fica a critério dela estabelecer o valor percentual dessa taxa que, no entanto, está pré-estabelecida no regulamento do fundo. Dessa maneira, se o regulamento disser que a taxa é de 2%, esta é a taxa anual. Todo fundo de investimento tem uma taxa de administração e o valor dela varia de acordo com o perfil do fundo. [(dicionario-de-finanças)](https://www.rico.com.vc/aprenda/dicionario-de-financas#T)     

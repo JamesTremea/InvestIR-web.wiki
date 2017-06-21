@@ -5,7 +5,7 @@
  - [Requisitos Não Funcionais](./ReqNaoFuncionais)
 
 # Diagramas
- - [Modelo Astah](https://github.com/JamesTremea/InvestIR-web/blob/master/documentos/Modelagem_InvestIR.asta)
-
+ - [Modelo Astah](https://github.com/JamesTremea/InvestIR-web/blob/master/src/main/resources/documents/Modelagem_InvestIR.asta)
+		  
 # Casos de Uso
  - [CdU001 - Inserir Informações Iniciais da Carteira](./CdU001-InserirInformaçõesIniciaisdaCarteira)
