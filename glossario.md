@@ -1,4 +1,4 @@
-﻿#Glossário  
+﻿# Glossário  
 
 ## 1. Informações Gerais  
 <sub> Este documento apresenta um grupo de conceitos e suas definições. </sub>  
@@ -175,6 +175,7 @@ Dá direito ao titular de uma opção de, se o desejar, vender ao lançador um l
 
 ### POSIÇÃO EM ABERTO
 Saldo de posições mantidas pelo investidor em mercados futuros e de opções. [(dicionario-de-finanças)](https://www.rico.com.vc/aprenda/dicionario-de-financas#P)     
+<a name="pr_ex"/> 
 
 ### PREÇO DE EXERCÍCIO DA OPÇÃO
 Preço por ação pelo qual um titular terá direito de comprar ou vender a totalidade das ações-objeto da opção. [(dicionario-de-finanças)](https://www.rico.com.vc/aprenda/dicionario-de-financas#P)     
@@ -190,6 +191,9 @@ Termo utilizado de forma genérica para designar todas os títulos cuja remunera
 
 ### SÉRIE DE OPÇÕES
 Expressão que denomina opções do mesmo tipo (compra ou venda) sobre um mesmo ativo, com o mesmo vencimento, e o mesmo preço de exercício. [(dicionario-de-finanças)](https://www.rico.com.vc/aprenda/dicionario-de-financas#S)     
+
+### STRIKE
+O mesmo que ([Preço de Exercício de Opção](#pr_ex)).
 
 ### TAXA DE ADMINISTRAÇÃO
 Taxa cobrada pela instituição financeira pela administração de um fundo de investimento. Como se trata da remuneração do serviço prestado pela instituição, fica a critério dela estabelecer o valor percentual dessa taxa que, no entanto, está pré-estabelecida no regulamento do fundo. Dessa maneira, se o regulamento disser que a taxa é de 2%, esta é a taxa anual. Todo fundo de investimento tem uma taxa de administração e o valor dela varia de acordo com o perfil do fundo. [(dicionario-de-finanças)](https://www.rico.com.vc/aprenda/dicionario-de-financas#T)     
