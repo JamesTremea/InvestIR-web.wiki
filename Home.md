@@ -12,7 +12,7 @@ This APP is applicable only in brazilian stocks market (Bovespa) and has no comp
  - [Requisitos Não Funcionais](./ReqNaoFuncionais)
 
 # Diagramas
- - [Modelo Astah](https://github.com/JamesTremea/InvestIR-web/blob/master/src/main/resources/documents/Modelagem_InvestIR.asta)
+ - [Modelo Astah](https://github.com/JamesTremea/InvestIR-web/blob/master/src/main/resources/documents/)
 
 
 # Casos de Uso

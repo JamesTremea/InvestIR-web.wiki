@@ -5,8 +5,9 @@
 
 <a name="rng001"/> 
    
-### RNG001 - Somente usuários cadastrados podem acessar o sistema.  
-Todo usuário precisa efetuar um cadastro básico com, pelo menos, seu Nome, Senha e e-mail para poder acessar o sistema.   
+### RNG001 - Somente usuários cadastrados e logados podem acessar o sistema.  
+Todo usuário precisa, após efetuar um cadastro básico com seu Nome, Senha e e-mail, efetuar Logon no sistema para poder acessá-lo.
+
    
 <a name="rng002"/> 
 
@@ -125,7 +126,8 @@ Por se tratar de um sistema voltado para pessoas que operam ativos em bolsa, tod
 <a name="rng018"/>  
 
 ### RNG018 - Sigilo de dados   
-O administrador não poderá ter acesso às carteiras nem às informações pessoais dos clientes, exceto seu nome, e-mail e login, para efeitos de restabelecimento de acesso do usuário à sua conta, quando solicitado, e envio de informações/mensagens autorizadas pelo próprio cliente. 
+Somente o próprio Usuário terá acesso aos seus dados pessoais.
+O administrador poderá ter acesso às informações públicas dos clientes, como seu nome, e-mail e login, para efeitos de restabelecimento de acesso do usuário à sua conta, quando solicitado, e envio de informações/mensagens autorizadas pelo próprio cliente. 
 
   
 <a name="rng019"/>  
@@ -171,8 +173,8 @@ Caso haja algum campo de inserção de dados cujo conteúdo seja inconsistente, 
 
 <a name="rng024"/>
 
-### RNG024 - O preço médio de qualquer ativo em carteira tem que ser positivo  
-O preço médio de qualquer ativo não pode ser menor nem igual a R$ 0,00. [(MSG015)](#msg015)     
+### RNG024 - O preço médio de qualquer ativo tem que ser positivo  
+O preço médio de qualquer ativo m carteira não pode ser menor nem igual a R$ 0,00. [(MSG015)](#msg015)     
 
 
 <a name="rng025"/>
@@ -186,30 +188,12 @@ O valor do crédito de IRRF ou dos Prejuízos Acumulados não podem ser negativo
 ### RNG026 - Confirmar criação de carteira vazia
 Caso a carteira, no momento de sua criação, não possua nenhum ativo, o sistema deverá solicitar confirmação antes de salvá-la [(MSG002)](#msg002).
 
+
 <a name="rng027"/>
 
-### RNG027 - 
-
-
-
-<a name="rng028"/>
-
-### RNG028 - 
-
-
-
-<a name="rng029"/>
-
-### RNG029 - 
-
-
-
-<a name="rng030"/>
-
-### RNG030 - 
-
-
-
+### RNG027 - Débito de IRRF ou Lucros Acumulados  
+O valor inicial do crédito de IRRF ou dos Prejuízos Acumulados não podem ser negativos. Essa situação geraria um débito de Imposto de Renda anterior ao cadastro no sistema que deveria ser quitado com a Receita Federal antes do Usuário começar a utilizar o sistema.
+Caso esses dados sejam informados com valores negativos na hora da criação da carteira, o sistema apresentará uma mensagem de erro e solicitará a correção dos dados informados [(MSG016)](#msg016).
 
 
 <hr>
@@ -292,7 +276,7 @@ Sua senha não está de acordo com os requisitos mínimos. Favor definir outra s
 <a name="msg013"/>    
 
 ### MSG013  
-A data inicial da carteira não pode ser posterior à atual. [(RNG022)](#rng022) 
+A data inicial da carteira não pode ser posterior à atual. (**Alerta**)  
 
 
 <a name="msg014"/>    
@@ -304,36 +288,19 @@ A sua carteira ainda não foi criada. Deseja criá-la agora? (**Notificação**)
 <a name="msg015"/>    
 
 ### MSG015  
-Preço médio do ativo não pode ser igual ou menor que R$ 0,00. Insira o valor correto. (**Erro**)  
+Preço médio do ativo em carteira não pode ser igual ou menor que R$ 0,00. Insira o valor correto. (**Erro**)  
 
 
 <a name="msg016"/>    
 
 ### MSG016  
-
+Dados iniciais de Crédito de IRRF e Prejuízos em Operações Normais, Daytrade e com FII's não podem ser negativos. (**Erro**)
 
 
 <a name="msg017"/>    
 
 ### MSG017 
+Confirma a inserção dos campos {xxx} em branco? (**Alerta**)
 
 
-
-<a name="msg018"/>    
-
-### MSG018     
-
-
-
-<a name="msg019"/>
-
-### MSG019     
-
-
-
-<a name="msg020"/>
-
-### MSG020     
-
-
-    
+  
