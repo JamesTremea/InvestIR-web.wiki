@@ -49,7 +49,7 @@ As operações de venda, no mercado normal, de Ações, Ouro ativo financeiro, O
    
 <a name="rng007"/>  
 
-### RNG007 - IR em operações intraday (Operações daytrade)   
+### RNG007 - IR em operações daytrade   
 As operações de venda daytrade de Ações, Ouro ativo financeiro e Opções são tributadas em 20% sobre os lucros auferidos no mês.          
 [(RIR/1999 - Regulamento do Imposto de Renda)](http://www.planalto.gov.br/ccivil_03/decreto/d3000.htm)   
 
